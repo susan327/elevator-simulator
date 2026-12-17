@@ -2,9 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
 import { readFileSync } from 'node:fs';
-import { ElevatorController } from '../js/elevator/ElevatorController.js';
-import { DoorController } from '../js/elevator/DoorController.js';
-import { CallController } from '../js/control/CallController.js';
+import { ElevatorController } from '../js/elevator/ElevatorController.ts';
+import { DoorController } from '../js/elevator/DoorController.ts';
+import { CallController } from '../js/control/CallController.ts';
 
 function elevator(){
   const car={setFloorPosition(){},setDoorOpen(){}},building={floors:10,floorHeight:3,floorY:f=>f*3,setHallDoorOpen(){}};
